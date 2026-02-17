@@ -1,0 +1,1 @@
+# gallaorol-school
